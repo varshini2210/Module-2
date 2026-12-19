@@ -33,4 +33,4 @@ Enter the second integer: 11
 17
 ```
 ## Result
-Successfully wrote a Python program that defines a **lamda function** and take two
+Successfully wrote a Python program that defines a **lamda function** and take two arguements `a` and `b`, and returns their sum.
